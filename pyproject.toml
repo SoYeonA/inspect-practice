@@ -1,0 +1,10 @@
+[project]
+name = "inspect-practice"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.20.0",
+    "inspect-ai>=0.3.297",
+    "openai>=3.68.0",
+    "python-dotenv>=1.2.4",
+]
